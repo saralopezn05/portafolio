@@ -3,7 +3,7 @@
     <title>Portafolio</title>
     <link href="https://saralopezn05.github.io/portafolio/feed.xml" rel="self" />
     <link href="https://saralopezn05.github.io/portafolio" />
-    <updated>2026-12-04T04:03:55-05:00</updated>
+    <updated>2026-12-04T04:07:08-05:00</updated>
     <author>
         <name>Sara Neme</name>
     </author>
@@ -23,7 +23,7 @@
             <summary type="html">
                 <![CDATA[
                         <img src="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" alt="" />
-                    Sueño y canción de cuna
+                    Sueño y canción de cuna Mundo creado a partir de fragmentos de varias canciones y melodías 
                 ]]>
             </summary>
         <content type="html">
@@ -31,6 +31,7 @@
                     <p><img src="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" class="type:primaryImage" alt="" /></p>
                 <p><strong>Sueño y canción de cuna</strong></p>
 <p><audio loading="lazy" controls="controls" src="https://saralopezn05.github.io/portafolio/media/posts/3/noviahermosafinal.mp3"></audio></p>
+<p>Mundo creado a partir de fragmentos de varias canciones y melodías </p>
             ]]>
         </content>
     </entry>
