@@ -3,10 +3,32 @@
     <title>Portafolio</title>
     <link href="https://saralopezn05.github.io/portafolio/feed.xml" rel="self" />
     <link href="https://saralopezn05.github.io/portafolio" />
-    <updated>1969-12-31T19:00:00-05:00</updated>
+    <updated>2026-12-04T03:26:15-05:00</updated>
     <author>
         <name>Sara Neme</name>
     </author>
     <id>https://saralopezn05.github.io/portafolio</id>
 
+    <entry>
+        <title>Cuerpo</title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/cuerpo.html"/>
+        <id>https://saralopezn05.github.io/portafolio/cuerpo.html</id>
+
+        <updated>2026-12-04T03:26:15-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Lienzo de 70x100 Óleo sobre lienzo
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220.jpg" alt="" width="3734" height="4982" sizes="(max-width: 768px) 100vw, 1360px" srcset="https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xs.jpg 300w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-sm.jpg 480w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-md.jpg 768w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-lg.jpg 1024w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xl.jpg 1360w"></figure>
+<p>Lienzo de 70x100</p>
+<p>Óleo sobre lienzo</p>
+            ]]>
+        </content>
+    </entry>
 </feed>

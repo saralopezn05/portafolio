@@ -9,5 +9,19 @@
         "name": "Sara Neme"
     },
     "items": [
+        {
+            "id": "https://saralopezn05.github.io/portafolio/cuerpo.html",
+            "url": "https://saralopezn05.github.io/portafolio/cuerpo.html",
+            "title": "Cuerpo",
+            "summary": "Lienzo de 70x100 Óleo sobre lienzo",
+            "content_html": "<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220.jpg\" alt=\"\" width=\"3734\" height=\"4982\" sizes=\"(max-width: 768px) 100vw, 1360px\" srcset=\"https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xs.jpg 300w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-sm.jpg 480w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-md.jpg 768w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-lg.jpg 1024w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xl.jpg 1360w\"></figure>\n<p>Lienzo de 70x100</p>\n<p>Óleo sobre lienzo</p>",
+            "author": {
+                "name": "Sara Neme"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-04T03:26:15-05:00",
+            "date_modified": "2026-12-04T03:26:15-05:00"
+        }
     ]
 }
