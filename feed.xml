@@ -3,7 +3,7 @@
     <title>Portafolio</title>
     <link href="https://saralopezn05.github.io/portafolio/feed.xml" rel="self" />
     <link href="https://saralopezn05.github.io/portafolio" />
-    <updated>2026-12-04T04:02:13-05:00</updated>
+    <updated>2026-12-04T04:03:55-05:00</updated>
     <author>
         <name>Sara Neme</name>
     </author>
@@ -16,19 +16,19 @@
         </author>
         <link href="https://saralopezn05.github.io/portafolio/sueno-y-cancion-de-cuna.html"/>
         <id>https://saralopezn05.github.io/portafolio/sueno-y-cancion-de-cuna.html</id>
-        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/3/_-1.jpeg" medium="image" />
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" medium="image" />
             <category term="Audiovisual"/>
 
         <updated>2026-12-04T03:54:22-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://saralopezn05.github.io/portafolio/media/posts/3/_-1.jpeg" alt="" />
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" alt="" />
                     Sueño y canción de cuna
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/3/_-1.jpeg" class="type:primaryImage" alt="" /></p>
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" class="type:primaryImage" alt="" /></p>
                 <p><strong>Sueño y canción de cuna</strong></p>
 <p><audio loading="lazy" controls="controls" src="https://saralopezn05.github.io/portafolio/media/posts/3/noviahermosafinal.mp3"></audio></p>
             ]]>
