@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://saralopezn05.github.io/portafolio/sitemap.xml
