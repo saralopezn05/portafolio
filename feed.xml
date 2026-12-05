@@ -3,113 +3,283 @@
     <title>Portafolio</title>
     <link href="https://saralopezn05.github.io/portafolio/feed.xml" rel="self" />
     <link href="https://saralopezn05.github.io/portafolio" />
-    <updated>2026-12-04T20:28:09-05:00</updated>
+    <updated>2026-12-04T23:22:08-05:00</updated>
     <author>
         <name>Sara Neme</name>
     </author>
     <id>https://saralopezn05.github.io/portafolio</id>
 
     <entry>
-        <title>Hada saltando de aquí pa&#x27; allá y de allá pa&#x27; acá</title>
+        <title>Servicio Corriente</title>
         <author>
             <name>Sara Neme</name>
         </author>
-        <link href="https://saralopezn05.github.io/portafolio/hada-saltando-de-aqui-a-alla.html"/>
-        <id>https://saralopezn05.github.io/portafolio/hada-saltando-de-aqui-a-alla.html</id>
-        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/5/Diseno-sin-titulo-2.png" medium="image" />
-            <category term="Ilustración"/>
-            <category term="Audiovisual"/>
+        <link href="https://saralopezn05.github.io/portafolio/servicio-corriente.html"/>
+        <id>https://saralopezn05.github.io/portafolio/servicio-corriente.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/19/Diseno-sin-titulo-25-2.png" medium="image" />
+            <category term="Grabado"/>
 
-        <updated>2026-12-04T20:23:46-05:00</updated>
+        <updated>2026-12-04T23:22:08-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://saralopezn05.github.io/portafolio/media/posts/5/Diseno-sin-titulo-2.png" alt="" />
-                    Un pequeño disco artesanal de fenaquistoscopio del mundo de una hadita. data-is-external-image="true">
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/19/Diseno-sin-titulo-25-2.png" alt="" />
+                    Grabado relieve sobre mdf a color Placas de ruta
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/5/Diseno-sin-titulo-2.png" class="type:primaryImage" alt="" /></p>
-                <p><span data-subtree="aimfl,mfl">Un pequeño disco artesanal de </span><em><span class="rQesXe MPyX">fenaquistoscopio</span> </em>del mundo de una hadita.</p>
-<figure class="post__image"><img  src="https://saralopezn05.github.io/portafolio/media/posts/5/Diseno-sin-titulo.png" alt="" width="3991" height="4015" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-lg.png 1024w"></figure><figure class="post__image"><img loading="lazy"  width="100%"</figure>
-<div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/jOEv2W1t2iM?si=_zlWzbLwhm0TZVEX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"> data-is-external-image="true"></iframe></div>
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/19/Diseno-sin-titulo-25-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/19/Diseno-sin-titulo-24.png" alt="" width="2616" height="3845" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-24-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-24-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-24-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-24-lg.png 1024w"></figure>
+<p>Grabado relieve sobre mdf a color</p>
+<p>Placas de ruta </p>
+<figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/19/Diseno-sin-titulo-25.png" alt="" width="2700" height="3938" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-25-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-25-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-25-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/19/responsive/Diseno-sin-titulo-25-lg.png 1024w"></figure>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>HUMO</title>
+        <title>Crecimiento</title>
         <author>
             <name>Sara Neme</name>
         </author>
-        <link href="https://saralopezn05.github.io/portafolio/humo.html"/>
-        <id>https://saralopezn05.github.io/portafolio/humo.html</id>
-        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/4/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-2.png" medium="image" />
-            <category term="Ilustración"/>
+        <link href="https://saralopezn05.github.io/portafolio/crecimiento.html"/>
+        <id>https://saralopezn05.github.io/portafolio/crecimiento.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/18/Diseno-sin-titulo-22-2.png" medium="image" />
+            <category term="Grabado"/>
 
-        <updated>2026-12-04T19:53:04-05:00</updated>
+        <updated>2026-12-04T23:19:08-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://saralopezn05.github.io/portafolio/media/posts/4/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-2.png" alt="" />
-                    Rapidógrafos sobre cartulina de color.
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/18/Diseno-sin-titulo-22-2.png" alt="" />
+                    Grabado relieve - linóleo Primera vez haciendo grabado
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/4/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-2.png" class="type:primaryImage" alt="" /></p>
-                <figure class="post__image"><img  src="undefined" alt="" data-is-external-image="true"></figure><figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/4/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m..png" alt="" width="1336" height="1890" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-lg.png 1024w"></figure>
-<p>Rapidógrafos sobre cartulina de color.</p>
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/18/Diseno-sin-titulo-22-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/18/Diseno-sin-titulo-22.png" alt="" width="2921" height="4057" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-22-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-22-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-22-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-22-lg.png 1024w"></figure>
+<p>Grabado relieve - linóleo</p>
+<p>Primera vez haciendo grabado</p>
+<figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/18/Diseno-sin-titulo-23.png" alt="" width="2925" height="4205" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-23-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-23-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-23-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/18/responsive/Diseno-sin-titulo-23-lg.png 1024w"></figure>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Sueño y canción de cuna</title>
+        <title>Encaje abandonado</title>
         <author>
             <name>Sara Neme</name>
         </author>
-        <link href="https://saralopezn05.github.io/portafolio/sueno-y-cancion-de-cuna.html"/>
-        <id>https://saralopezn05.github.io/portafolio/sueno-y-cancion-de-cuna.html</id>
-        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" medium="image" />
-            <category term="Audiovisual"/>
+        <link href="https://saralopezn05.github.io/portafolio/encaje-abandonado.html"/>
+        <id>https://saralopezn05.github.io/portafolio/encaje-abandonado.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/17/Diseno-sin-titulo-21.png" medium="image" />
+            <category term="Grabado"/>
 
-        <updated>2026-12-04T03:54:22-05:00</updated>
+        <updated>2026-12-04T23:14:43-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" alt="" />
-                    Sueño y canción de cuna Mundo creado a partir de fragmentos de&hellip;
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/17/Diseno-sin-titulo-21.png" alt="" />
+                    Grabado relieve a la contrafibra.
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg" class="type:primaryImage" alt="" /></p>
-                <p><strong>Sueño y canción de cuna</strong></p>
-<p><audio loading="lazy" controls="controls" src="https://saralopezn05.github.io/portafolio/media/posts/3/noviahermosafinal.mp3"></audio></p>
-<p>Mundo creado a partir de fragmentos de varias canciones y melodías </p>
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/17/Diseno-sin-titulo-21.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/17/Diseno-sin-titulo-21-2.png" alt="" width="2923" height="4182" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/17/responsive/Diseno-sin-titulo-21-2-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/17/responsive/Diseno-sin-titulo-21-2-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/17/responsive/Diseno-sin-titulo-21-2-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/17/responsive/Diseno-sin-titulo-21-2-lg.png 1024w"></figure>
+<p>Grabado relieve a la contrafibra.</p>
             ]]>
         </content>
     </entry>
     <entry>
-        <title>Cuerpo</title>
+        <title>Amiga</title>
         <author>
             <name>Sara Neme</name>
         </author>
-        <link href="https://saralopezn05.github.io/portafolio/cuerpo.html"/>
-        <id>https://saralopezn05.github.io/portafolio/cuerpo.html</id>
-        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220-2.jpg" medium="image" />
-            <category term="Pintura"/>
+        <link href="https://saralopezn05.github.io/portafolio/amiga.html"/>
+        <id>https://saralopezn05.github.io/portafolio/amiga.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/16/Diseno-sin-titulo-19-2.png" medium="image" />
+            <category term="Grabado"/>
 
-        <updated>2026-12-04T03:26:15-05:00</updated>
+        <updated>2026-12-04T23:11:31-05:00</updated>
             <summary type="html">
                 <![CDATA[
-                        <img src="https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220-2.jpg" alt="" />
-                    Lienzo de 70x100 Óleo sobre lienzo
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/16/Diseno-sin-titulo-19-2.png" alt="" />
+                    Grabado relieve - linóleo Hay que verse y ver con ojos más&hellip;
                 ]]>
             </summary>
         <content type="html">
             <![CDATA[
-                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220-2.jpg" class="type:primaryImage" alt="" /></p>
-                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220.jpg" alt="" width="3734" height="4982" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xs.jpg 300w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-sm.jpg 480w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-md.jpg 768w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-lg.jpg 1024w"></figure>
-<p>Lienzo de 70x100</p>
-<p>Óleo sobre lienzo</p>
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/16/Diseno-sin-titulo-19-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/16/Diseno-sin-titulo-19.png" alt="" width="2985" height="4298" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-19-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-19-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-19-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-19-lg.png 1024w"></figure>
+<p>Grabado relieve - linóleo</p>
+<p>Hay que verse y ver con ojos más amables. </p>
+<figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/16/Diseno-sin-titulo-20.png" alt="" width="2994" height="4425" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-20-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-20-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-20-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/16/responsive/Diseno-sin-titulo-20-lg.png 1024w"></figure>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Esa luz con nubes </title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/esa-luz-con-nubes.html"/>
+        <id>https://saralopezn05.github.io/portafolio/esa-luz-con-nubes.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/15/Diseno-sin-titulo-18-2.png" medium="image" />
+            <category term="Grabado"/>
+
+        <updated>2026-12-04T23:04:12-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/15/Diseno-sin-titulo-18-2.png" alt="" />
+                    Grabado relieve - linóleo Una imagen premonitoria de un triste y confunzo&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/15/Diseno-sin-titulo-18-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/15/Diseno-sin-titulo-18.png" alt="" width="4041" height="2886" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/15/responsive/Diseno-sin-titulo-18-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/15/responsive/Diseno-sin-titulo-18-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/15/responsive/Diseno-sin-titulo-18-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/15/responsive/Diseno-sin-titulo-18-lg.png 1024w"></figure>
+<p>Grabado relieve - linóleo</p>
+<p>Una imagen premonitoria de un triste y confunzo final.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Y.O y el pensamiento </title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/yo-y-el-pensamiento.html"/>
+        <id>https://saralopezn05.github.io/portafolio/yo-y-el-pensamiento.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/14/Diseno-sin-titulo-17-2.png" medium="image" />
+            <category term="Grabado"/>
+
+        <updated>2026-12-04T23:00:02-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/14/Diseno-sin-titulo-17-2.png" alt="" />
+                    Grabado relieve a la fibra:
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/14/Diseno-sin-titulo-17-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/14/Diseno-sin-titulo-16.png" alt="" width="2876" height="4141" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-16-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-16-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-16-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-16-lg.png 1024w"></figure>
+<p>Grabado relieve a la fibra:</p>
+<figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/14/Diseno-sin-titulo-17.png" alt="" width="2591" height="3657" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-17-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-17-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-17-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/14/responsive/Diseno-sin-titulo-17-lg.png 1024w"></figure>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Frío</title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/frio.html"/>
+        <id>https://saralopezn05.github.io/portafolio/frio.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/13/Diseno-sin-titulo-14-2.png" medium="image" />
+            <category term="Grabado"/>
+
+        <updated>2026-12-04T22:51:44-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/13/Diseno-sin-titulo-14-2.png" alt="" />
+                    Litografía con la técnica: aguada.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/13/Diseno-sin-titulo-14-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/13/Diseno-sin-titulo-14.png" alt="" width="2801" height="4105" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-14-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-14-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-14-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-14-lg.png 1024w"></figure>
+<p>Litografía con la técnica: aguada.</p>
+<figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/13/Diseno-sin-titulo-15.png" alt="" width="3358" height="4747" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-15-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-15-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-15-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/13/responsive/Diseno-sin-titulo-15-lg.png 1024w"></figure>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Lengua de un amante</title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/lengua-de-un-amante.html"/>
+        <id>https://saralopezn05.github.io/portafolio/lengua-de-un-amante.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/12/Diseno-sin-titulo-12-2.png" medium="image" />
+            <category term="Grabado"/>
+
+        <updated>2026-12-04T22:47:29-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/12/Diseno-sin-titulo-12-2.png" alt="" />
+                    Litografía: una boca con un pensamiento.
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/12/Diseno-sin-titulo-12-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/12/Diseno-sin-titulo-12.png" alt="" width="2668" height="3792" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-12-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-12-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-12-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-12-lg.png 1024w"></figure>
+<figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/12/Diseno-sin-titulo-13.png" alt="" width="3688" height="5196" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-13-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-13-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-13-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/12/responsive/Diseno-sin-titulo-13-lg.png 1024w"></figure>
+<p>Litografía: una boca con un pensamiento.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>CABRAS </title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/cabras.html"/>
+        <id>https://saralopezn05.github.io/portafolio/cabras.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/11/Diseno-sin-titulo-8-2.png" medium="image" />
+            <category term="Grabado"/>
+
+        <updated>2026-12-04T22:40:20-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/11/Diseno-sin-titulo-8-2.png" alt="" />
+                    Imagen realizada a partir de la canción "Cabras" de Little Jesus y&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/11/Diseno-sin-titulo-8-2.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/11/Diseno-sin-titulo-8-3.png" alt="" width="3975" height="2805" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/11/responsive/Diseno-sin-titulo-8-3-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/11/responsive/Diseno-sin-titulo-8-3-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/11/responsive/Diseno-sin-titulo-8-3-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/11/responsive/Diseno-sin-titulo-8-3-lg.png 1024w"></figure>
+<p>Imagen realizada a partir de la canción "Cabras" de Little Jesus y Jimena González.</p>
+<div class="gallery-wrapper gallery-wrapper--full"><div class="gallery" data-is-empty="false" data-translation="Add images" data-columns="3">
+<figure class="gallery__item"><a href="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-9.png" data-size="5275x3672"><img loading="lazy" src="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-9-thumbnail.png" alt="" width="768" height="535"></a>
+<figcaption>Placa 1</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-10.png" data-size="5002x3529"><img loading="lazy" src="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-10-thumbnail.png" alt="" width="768" height="542"></a>
+<figcaption>Placa 2</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-11.png" data-size="4923x3454"><img loading="lazy" src="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-11-thumbnail.png" alt="" width="768" height="539"></a>
+<figcaption>Placa 3</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-8.png" data-size="3975x2805"><img loading="lazy" src="https://saralopezn05.github.io/portafolio/media/posts/11/gallery/Diseno-sin-titulo-8-thumbnail.png" alt="" width="768" height="542"></a>
+<figcaption>Litografía a 3 tintas</figcaption>
+</figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Deseo de una amplia mordida</title>
+        <author>
+            <name>Sara Neme</name>
+        </author>
+        <link href="https://saralopezn05.github.io/portafolio/deseo-de-una-amplia-mordida.html"/>
+        <id>https://saralopezn05.github.io/portafolio/deseo-de-una-amplia-mordida.html</id>
+        <media:content url="https://saralopezn05.github.io/portafolio/media/posts/10/00D771F9-1AFC-480E-8DC7-DD7D299A6628.jpg" medium="image" />
+            <category term="Grabado"/>
+
+        <updated>2026-12-04T22:22:53-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://saralopezn05.github.io/portafolio/media/posts/10/00D771F9-1AFC-480E-8DC7-DD7D299A6628.jpg" alt="" />
+                    Litografía en piedra litográfica. 
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://saralopezn05.github.io/portafolio/media/posts/10/00D771F9-1AFC-480E-8DC7-DD7D299A6628.jpg" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><img loading="lazy"  src="https://saralopezn05.github.io/portafolio/media/posts/10/Diseno-sin-titulo-7.png" alt="" width="2798" height="3937" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://saralopezn05.github.io/portafolio/media/posts/10/responsive/Diseno-sin-titulo-7-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/10/responsive/Diseno-sin-titulo-7-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/10/responsive/Diseno-sin-titulo-7-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/10/responsive/Diseno-sin-titulo-7-lg.png 1024w"></figure>
+<p>Litografía en piedra litográfica. </p>
             ]]>
         </content>
     </entry>
