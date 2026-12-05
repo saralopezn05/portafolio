@@ -10,10 +10,43 @@
     },
     "items": [
         {
+            "id": "https://saralopezn05.github.io/portafolio/hada-saltando-de-aqui-a-alla.html",
+            "url": "https://saralopezn05.github.io/portafolio/hada-saltando-de-aqui-a-alla.html",
+            "title": "Hada saltando de aquí pa&#x27; allá y de allá pa&#x27; acá",
+            "summary": "Un pequeño disco artesanal de fenaquistoscopio del mundo de una hadita. data-is-external-image=\"true\">",
+            "content_html": "<p><span data-subtree=\"aimfl,mfl\">Un pequeño disco artesanal de </span><em><span class=\"rQesXe MPyX\">fenaquistoscopio</span> </em>del mundo de una hadita.</p>\n<figure class=\"post__image\"><img  src=\"https://saralopezn05.github.io/portafolio/media/posts/5/Diseno-sin-titulo.png\" alt=\"\" width=\"3991\" height=\"4015\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/5/responsive/Diseno-sin-titulo-lg.png 1024w\"></figure><figure class=\"post__image\"><img loading=\"lazy\"  width=\"100%\"</figure>\n<div class=\"post__iframe\"><iframe loading=\"lazy\" width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/jOEv2W1t2iM?si=_zlWzbLwhm0TZVEX\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"> data-is-external-image=\"true\"></iframe></div>",
+            "image": "https://saralopezn05.github.io/portafolio/media/posts/5/Diseno-sin-titulo-2.png",
+            "author": {
+                "name": "Sara Neme"
+            },
+            "tags": [
+                   "Ilustración",
+                   "Audiovisual"
+            ],
+            "date_published": "2026-12-04T20:23:46-05:00",
+            "date_modified": "2026-12-04T20:28:09-05:00"
+        },
+        {
+            "id": "https://saralopezn05.github.io/portafolio/humo.html",
+            "url": "https://saralopezn05.github.io/portafolio/humo.html",
+            "title": "HUMO",
+            "summary": "Rapidógrafos sobre cartulina de color.",
+            "content_html": "<figure class=\"post__image\"><img  src=\"undefined\" alt=\"\" data-is-external-image=\"true\"></figure><figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://saralopezn05.github.io/portafolio/media/posts/4/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m..png\" alt=\"\" width=\"1336\" height=\"1890\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-xs.png 300w ,https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-sm.png 480w ,https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-md.png 768w ,https://saralopezn05.github.io/portafolio/media/posts/4/responsive/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-lg.png 1024w\"></figure>\n<p>Rapidógrafos sobre cartulina de color.</p>",
+            "image": "https://saralopezn05.github.io/portafolio/media/posts/4/Captura-de-pantalla-2026-12-04-a-las-7.48.31-p.m.-2.png",
+            "author": {
+                "name": "Sara Neme"
+            },
+            "tags": [
+                   "Ilustración"
+            ],
+            "date_published": "2026-12-04T19:53:04-05:00",
+            "date_modified": "2026-12-04T19:53:43-05:00"
+        },
+        {
             "id": "https://saralopezn05.github.io/portafolio/sueno-y-cancion-de-cuna.html",
             "url": "https://saralopezn05.github.io/portafolio/sueno-y-cancion-de-cuna.html",
             "title": "Sueño y canción de cuna",
-            "summary": "Sueño y canción de cuna Mundo creado a partir de fragmentos de varias canciones y melodías ",
+            "summary": "Sueño y canción de cuna Mundo creado a partir de fragmentos de&hellip;",
             "content_html": "<p><strong>Sueño y canción de cuna</strong></p>\n<p><audio loading=\"lazy\" controls=\"controls\" src=\"https://saralopezn05.github.io/portafolio/media/posts/3/noviahermosafinal.mp3\"></audio></p>\n<p>Mundo creado a partir de fragmentos de varias canciones y melodías </p>",
             "image": "https://saralopezn05.github.io/portafolio/media/posts/3/Katja-Mater.jpeg",
             "author": {
@@ -30,7 +63,7 @@
             "url": "https://saralopezn05.github.io/portafolio/cuerpo.html",
             "title": "Cuerpo",
             "summary": "Lienzo de 70x100 Óleo sobre lienzo",
-            "content_html": "<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220.jpg\" alt=\"\" width=\"3734\" height=\"4982\" sizes=\"(max-width: 768px) 100vw, 1360px\" srcset=\"https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xs.jpg 300w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-sm.jpg 480w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-md.jpg 768w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-lg.jpg 1024w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xl.jpg 1360w\"></figure>\n<p>Lienzo de 70x100</p>\n<p>Óleo sobre lienzo</p>",
+            "content_html": "<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220.jpg\" alt=\"\" width=\"3734\" height=\"4982\" sizes=\"(max-width: 1024px) 100vw, 1024px\" srcset=\"https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-xs.jpg 300w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-sm.jpg 480w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-md.jpg 768w ,https://saralopezn05.github.io/portafolio/media/posts/2/responsive/IMG_0220-lg.jpg 1024w\"></figure>\n<p>Lienzo de 70x100</p>\n<p>Óleo sobre lienzo</p>",
             "image": "https://saralopezn05.github.io/portafolio/media/posts/2/IMG_0220-2.jpg",
             "author": {
                 "name": "Sara Neme"
