@@ -3,7 +3,7 @@
     <title>Portafolio</title>
     <link href="https://saralopezn05.github.io/portafolio/feed.xml" rel="self" />
     <link href="https://saralopezn05.github.io/portafolio" />
-    <updated>2026-12-17T21:53:15-05:00</updated>
+    <updated>2026-12-18T01:35:37-05:00</updated>
     <author>
         <name>Sara Neme</name>
     </author>
@@ -17,6 +17,7 @@
         <link href="https://saralopezn05.github.io/portafolio/servicio-corriente.html"/>
         <id>https://saralopezn05.github.io/portafolio/servicio-corriente.html</id>
         <media:content url="https://saralopezn05.github.io/portafolio/media/posts/19/Diseno-sin-titulo-25-2.png" medium="image" />
+            <category term="Grabado"/>
 
         <updated>2026-12-04T23:22:08-05:00</updated>
             <summary type="html">
